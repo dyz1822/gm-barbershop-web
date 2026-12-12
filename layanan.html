@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Daftar Layanan — GM Barbershop</title>
+  <link rel="icon" type="image/jpeg" href="assets/img/gm-logo.jpg">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <header class="navbar">
+    <div class="container navbar-inner">
+      <a href="index.html" class="brand">
+        <div class="brand-mark">
+          <img src="assets/img/gm-logo.jpg" alt="Logo GM Barbershop" class="brand-logo">
+        </div>
+        <div class="brand-text">
+          <span class="brand-name">GM Barbershop</span>
+          <span class="brand-tagline">Ganteng Maksimal</span>
+        </div>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Buka menu navigasi">☰ Menu</button>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="index.html">Beranda</a>
+        <a href="layanan.html" class="active">Layanan</a>
+        <a href="jadwal.html">Jadwal Harian</a>
+        <a href="booking.html" class="nav-cta">Booking Now</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-header">
+      <div class="container">
+        <h1>Daftar Layanan GM Barbershop</h1>
+        <p>Pilih perawatan terbaik sesuai gaya dan kebutuhanmu. Semua sesi ditangani langsung oleh capster berpengalaman.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="filter-bar">
+          <input
+            type="text"
+            id="searchService"
+            class="form-control"
+            placeholder="Cari layanan (misal: Fade, Beard, Coloring)..."
+            aria-label="Cari layanan"
+          >
+          <a href="booking.html" class="btn btn-primary btn-sm">+ Booking Langsung</a>
+        </div>
+
+        <div id="emptyServiceMsg" class="alert alert-info hidden">
+          Tidak ada layanan yang cocok dengan kata kunci pencarianmu.
+        </div>
+
+        <div class="grid-3">
+          <article class="card service-card">
+            <div class="card-icon">01</div>
+            <h3>Classic Haircut</h3>
+            <p>Potong rambut rapi sesuai konsultasi gaya, cuci rambut, pijat kepala relaksasi, dan hair styling.</p>
+            <div class="service-meta">
+              <span class="price">Rp 45.000</span>
+              <span class="duration">45 Menit</span>
+            </div>
+            <a href="booking.html?layanan=Classic%20Haircut" class="btn btn-primary btn-sm">Booking Layanan Ini</a>
+          </article>
+
+          <article class="card service-card">
+            <div class="card-icon">02</div>
+            <h3>Skin Fade &amp; Styling</h3>
+            <p>Potongan gradasi halus (low, mid, atau high fade) dengan detail razor tajam dan pomade premium.</p>
+            <div class="service-meta">
+              <span class="price">Rp 55.000</span>
+              <span class="duration">50 Menit</span>
+            </div>
+            <a href="booking.html?layanan=Skin%20Fade%20%26%20Styling" class="btn btn-primary btn-sm">Booking Layanan Ini</a>
+          </article>
+
+          <article class="card service-card">
+            <div class="card-icon">03</div>
+            <h3>GM Complete Package</h3>
+            <p>Paket Ganteng Maksimal: potong rambut, beard trim, hot towel compress, cuci rambut, dan styling lengkap.</p>
+            <div class="service-meta">
+              <span class="price">Rp 75.000</span>
+              <span class="duration">60 Menit</span>
+            </div>
+            <a href="booking.html?layanan=GM%20Complete%20Package" class="btn btn-primary btn-sm">Booking Layanan Ini</a>
+          </article>
+
+          <article class="card service-card">
+            <div class="card-icon">04</div>
+            <h3>Beard Trim &amp; Shave</h3>
+            <p>Merapikan bentuk jenggot &amp; kumis menggunakan shaver dan pisau steril, dilengkapi handuk hangat &amp; aftershave.</p>
+            <div class="service-meta">
+              <span class="price">Rp 30.000</span>
+              <span class="duration">30 Menit</span>
+            </div>
+            <a href="booking.html?layanan=Beard%20Trim%20%26%20Shave" class="btn btn-primary btn-sm">Booking Layanan Ini</a>
+          </article>
+
+          <article class="card service-card">
+            <div class="card-icon">05</div>
+            <h3>Hair Spa &amp; Creambath</h3>
+            <p>Perawatan kulit kepala anti-ketombe dengan serum vitamin rambut dan pijat bahu untuk kesegaran ekstra.</p>
+            <div class="service-meta">
+              <span class="price">Rp 50.000</span>
+              <span class="duration">40 Menit</span>
+            </div>
+            <a href="booking.html?layanan=Hair%20Spa%20%26%20Creambath" class="btn btn-primary btn-sm">Booking Layanan Ini</a>
+          </article>
+
+          <article class="card service-card">
+            <div class="card-icon">06</div>
+            <h3>Hair Coloring</h3>
+            <p>Pewarnaan rambut natural hitam, dark brown, atau fashion color menggunakan produk aman untuk rambut.</p>
+            <div class="service-meta">
+              <span class="price">Rp 120.000</span>
+              <span class="duration">75 Menit</span>
+            </div>
+            <a href="booking.html?layanan=Hair%20Coloring" class="btn btn-primary btn-sm">Booking Layanan Ini</a>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-bottom">
+        <span>&copy; 2026 GM Barbershop — Ganteng Maksimal.</span>
+        <span>Stay Sharp. Stay Ganteng Maksimal.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
