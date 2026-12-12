@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jadwal Harian — GM Barbershop</title>
+  <link rel="icon" type="image/jpeg" href="assets/img/gm-logo.jpg">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <header class="navbar">
+    <div class="container navbar-inner">
+      <a href="index.html" class="brand">
+        <div class="brand-mark">
+          <img src="assets/img/gm-logo.jpg" alt="Logo GM Barbershop" class="brand-logo">
+        </div>
+        <div class="brand-text">
+          <span class="brand-name">GM Barbershop</span>
+          <span class="brand-tagline">Ganteng Maksimal</span>
+        </div>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Buka menu navigasi">☰ Menu</button>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="index.html">Beranda</a>
+        <a href="layanan.html">Layanan</a>
+        <a href="jadwal.html" class="active">Jadwal Harian</a>
+        <a href="booking.html" class="nav-cta">Booking Now</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-header">
+      <div class="container">
+        <h1>Jadwal Booking Harian</h1>
+        <p>Pantau antrean dan slot jam capster yang sudah terisi di GM Barbershop sebelum menentukan jadwalmu.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="filter-bar">
+          <input
+            type="text"
+            id="filterSearch"
+            class="form-control"
+            placeholder="Cari nama pelanggan, capster, atau layanan..."
+            aria-label="Cari jadwal"
+          >
+          <select id="filterStatus" class="form-control" aria-label="Filter status">
+            <option value="">Semua Status</option>
+            <option value="Menunggu">Menunggu</option>
+            <option value="Selesai">Selesai</option>
+            <option value="Batal">Batal</option>
+          </select>
+          <a href="booking.html" class="btn btn-primary btn-sm">+ Tambah Booking</a>
+        </div>
+
+        <div id="emptyScheduleMsg" class="alert alert-info hidden">
+          Tidak ada jadwal yang sesuai dengan filter pencarian.
+        </div>
+
+        <div class="table-wrapper">
+          <table>
+            <thead>
+              <tr>
+                <th>No</th>
+                <th>Tanggal</th>
+                <th>Jam</th>
+                <th>Pelanggan</th>
+                <th>Layanan</th>
+                <th>Capster</th>
+                <th>Harga</th>
+                <th>Status</th>
+              </tr>
+            </thead>
+            <tbody id="scheduleBody">
+              <tr data-status="Selesai">
+                <td>1</td>
+                <td>2026-12-12</td>
+                <td><strong>10:00 WIB</strong></td>
+                <td>Raka Pratama<br><small class="muted">081234567891</small></td>
+                <td>Classic Haircut</td>
+                <td>Mas Reza</td>
+                <td>Rp 45.000</td>
+                <td><span class="badge badge-selesai">Selesai</span></td>
+              </tr>
+              <tr data-status="Menunggu">
+                <td>2</td>
+                <td>2026-12-12</td>
+                <td><strong>13:00 WIB</strong></td>
+                <td>Dimas Saputra<br><small class="muted">081398765432</small></td>
+                <td>GM Complete Package</td>
+                <td>Bro Kevin</td>
+                <td>Rp 75.000</td>
+                <td><span class="badge badge-menunggu">Menunggu</span></td>
+              </tr>
+              <tr data-status="Menunggu">
+                <td>3</td>
+                <td>2026-12-12</td>
+                <td><strong>15:00 WIB</strong></td>
+                <td>Fajar Nugroho<br><small class="muted">085211223344</small></td>
+                <td>Skin Fade &amp; Styling</td>
+                <td>Bang Dimas</td>
+                <td>Rp 55.000</td>
+                <td><span class="badge badge-menunggu">Menunggu</span></td>
+              </tr>
+              <tr data-status="Batal">
+                <td>4</td>
+                <td>2026-12-12</td>
+                <td><strong>16:00 WIB</strong></td>
+                <td>Bagas Setiawan<br><small class="muted">087899887766</small></td>
+                <td>Beard Trim &amp; Shave</td>
+                <td>Bro Kevin</td>
+                <td>Rp 30.000</td>
+                <td><span class="badge badge-batal">Batal</span></td>
+              </tr>
+              <tr data-status="Menunggu">
+                <td>5</td>
+                <td>2026-12-12</td>
+                <td><strong>19:00 WIB</strong></td>
+                <td>Aditya Mahendra<br><small class="muted">082144556677</small></td>
+                <td>Hair Spa &amp; Creambath</td>
+                <td>Bang Arman</td>
+                <td>Rp 50.000</td>
+                <td><span class="badge badge-menunggu">Menunggu</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-bottom">
+        <span>&copy; 2026 GM Barbershop — Ganteng Maksimal.</span>
+        <span>Stay Sharp. Stay Ganteng Maksimal.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
